@@ -1,5 +1,7 @@
 # AI 协作上下文（所有 AI 先读这个）
 
+> 仓库：https://github.com/ZHANG-163-creator/hackathon_public
+>
 > 最后更新：2026-12-24 ｜ 维护人：B（Lin）
 >
 > 这份文件是给**任何 AI 助手**看的“项目说明书”。不同人的 AI 之间没有共享记忆，

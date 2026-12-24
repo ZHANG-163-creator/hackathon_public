@@ -8,7 +8,14 @@
 
 - 阶段：W1 启动
 - 下一个检查点：**12/25（周五）数据源验证 v0**
-- 当前风险：GitHub 仓库地址待补；30 股名单待定；数据源待验证
+- 当前风险：仓库写权限/登录待确认；30 股名单待定；数据源待验证
+
+## 仓库
+
+- 公共仓库：https://github.com/ZHANG-163-creator/hackathon_public
+- 远端 main 目前只有一行占位 README
+- B 已在本地分支 `feat/b-backend-skeleton` 准备好骨架，待 push 后开 PR
+- 仓库在 `ZHANG-163-creator` 名下，需要确认 Lin 是否有 write 权限
 
 ## 角色状态
 
@@ -40,7 +47,8 @@
 
 ## 阻塞 / 需要决策
 
-- [ ] GitHub 仓库地址（public 还是 private？在谁名下？）
+- [ ] Lin 是否已被仓库主人加为 collaborator（需要 write 权限）
+- [x] GitHub 仓库地址：https://github.com/ZHANG-163-creator/hackathon_public
 - [ ] 30 股最终名单
 - [ ] 数据源账号/预算/许可
 - [ ] “外部新资料 ≤60 秒”的定义
