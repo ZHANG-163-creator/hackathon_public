@@ -1,0 +1,124 @@
+{
+  "markets": [
+    {
+      "market": "CN",
+      "name": "A股",
+      "index": {
+        "security_id": "CN:000001.SH",
+        "name": "上证指数",
+        "value": 3123.45,
+        "change_pct": 0.42,
+        "currency": "CNY",
+        "as_of": "2026-12-23T07:00:00Z"
+      }
+    },
+    {
+      "market": "HK",
+      "name": "港股",
+      "index": {
+        "security_id": "HK:HSI",
+        "name": "恒生指数",
+        "value": 19876.5,
+        "change_pct": -0.31,
+        "currency": "HKD",
+        "as_of": "2026-12-23T08:00:00Z"
+      }
+    },
+    {
+      "market": "US",
+      "name": "美股",
+      "index": {
+        "security_id": "US:SPX",
+        "name": "标普500",
+        "value": 5123.4,
+        "change_pct": 0.18,
+        "currency": "USD",
+        "as_of": "2026-12-23T21:00:00Z"
+      }
+    }
+  ],
+  "sample_stocks": [
+    {
+      "security_id": "CN:600519",
+      "ticker": "600519",
+      "name": "贵州茅台",
+      "market": "CN",
+      "currency": "CNY",
+      "price": 1520.0,
+      "change_pct": 0.85
+    },
+    {
+      "security_id": "CN:000858",
+      "ticker": "000858",
+      "name": "五粮液",
+      "market": "CN",
+      "currency": "CNY",
+      "price": 138.5,
+      "change_pct": -0.42
+    },
+    {
+      "security_id": "CN:300750",
+      "ticker": "300750",
+      "name": "宁德时代",
+      "market": "CN",
+      "currency": "CNY",
+      "price": 268.2,
+      "change_pct": 1.36
+    },
+    {
+      "security_id": "HK:00700",
+      "ticker": "00700",
+      "name": "腾讯控股",
+      "market": "HK",
+      "currency": "HKD",
+      "price": 380.0,
+      "change_pct": 0.53
+    },
+    {
+      "security_id": "HK:09988",
+      "ticker": "09988",
+      "name": "阿里巴巴-W",
+      "market": "HK",
+      "currency": "HKD",
+      "price": 85.2,
+      "change_pct": -1.02
+    },
+    {
+      "security_id": "HK:03690",
+      "ticker": "03690",
+      "name": "美团-W",
+      "market": "HK",
+      "currency": "HKD",
+      "price": 120.4,
+      "change_pct": 0.91
+    },
+    {
+      "security_id": "US:AAPL",
+      "ticker": "AAPL",
+      "name": "Apple",
+      "market": "US",
+      "currency": "USD",
+      "price": 235.0,
+      "change_pct": 0.27
+    },
+    {
+      "security_id": "US:MSFT",
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "market": "US",
+      "currency": "USD",
+      "price": 430.0,
+      "change_pct": -0.15
+    },
+    {
+      "security_id": "US:NVDA",
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "market": "US",
+      "currency": "USD",
+      "price": 140.0,
+      "change_pct": 2.18
+    }
+  ],
+  "disclaimer": "模拟数据，仅用于开发联调，不构成投资建议。"
+}
